@@ -1,0 +1,12 @@
+		<?php 
+		
+			$conitems3 = mysql_query("SELECT * FROM item WHERE url_imagen = '$id_imagen'");
+			if($conitems3 === FALSE) {
+			die(mysql_error());
+			}
+			if($row3 = mysql_fetch_array($conitems3))
+			{
+				$id_item = $row3["id_item"];
+				$nombre_item = $row3["nombre_item"];
+			}
+		?>
